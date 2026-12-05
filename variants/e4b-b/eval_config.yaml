@@ -1,0 +1,6 @@
+evaluation:
+  # 120 s (v4: 240 s) bounds hanging commands; v4 devset rich_4006 overran the 8-min cap to 785 s.
+  timeout_seconds: 120
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80

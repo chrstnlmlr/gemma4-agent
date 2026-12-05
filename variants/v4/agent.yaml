@@ -1,0 +1,17 @@
+# v4: unchanged public configuration from kaggle.com/code/honghanhhh/gemma-4-baseline-lb-0-24
+# (stated public LB 0.24; based on flexonafft/gemma-4-budget-aware-coding-agent-v2, public 0.22).
+# Publicly shared Competition Code (OSI license per competition rules).
+name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml

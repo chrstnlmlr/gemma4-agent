@@ -1,0 +1,18 @@
+# e4b-a (12.11.2026) = v5 with the base model switched to gemma-4-e4b-it-qat-w4a16-ct (Small Model Prize baseline);
+# no other change.
+# v5 = v4 (public configuration from kaggle.com/code/honghanhhh/gemma-4-baseline-lb-0-24) with the unused
+# graph tools removed (0/637 calls in our v4 devset run, ~480 schema tokens per model call) and a 120 s command limit.
+# v4 source:
+# (stated public LB 0.24; based on flexonafft/gemma-4-budget-aware-coding-agent-v2, public 0.22).
+# Publicly shared Competition Code (OSI license per competition rules).
+name: swe_agent
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

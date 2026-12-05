@@ -1,0 +1,8 @@
+temperature: 0.2
+top_p: 0.95
+# 16384 (sample default) reserves half of vLLM's 32768 context for output, so every
+# request fails once the history passes 16k tokens (3/26 devset tasks, run devset-v0-kaggle).
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true
