@@ -58,6 +58,8 @@ evals/
   empty_kaggle.jsonl       empty-patch check per task
   difficulty.csv           per-task metrics computed with swegemma.difficulty
   kaggle_image_freeze.txt  pip freeze of the scoring image used for parity checks
+paper/                     paper-track writeup (Markdown, PDF, figure)
+evidence/                  per-run outcomes, environment hashes, task-set definitions, recompute.py
 ```
 
 ---
@@ -89,6 +91,12 @@ Check gold or empty patches on CPU (`--gold`, `--gold-empty`), then compare runs
 python tools/build_eval_notebook.py --gold --tasks all
 python tools/compare_e4b.py A=<results_dir_a> B=<results_dir_b>
 ```
+
+---
+
+## Paper
+
+`paper/` contains the paper-track writeup *Reproducibility Pitfalls in Coding-Agent Evaluation: Lessons from the Gemma 4 Developer Agent Competition* as submitted on 12 November 2026 (`paper/paper.md`, `paper/paper.pdf`; also on [Kaggle](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794423283023)). `evidence/` holds its evidence package; `python3 evidence/recompute.py` recomputes the variability results from the outcome CSV with the standard library only.
 
 ---
 
