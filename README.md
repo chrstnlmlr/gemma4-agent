@@ -1,6 +1,6 @@
 # Gemma 4 Developer Agent
 
-Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal**.
+Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal, rank 391 of 7,139 teams (top 5.5 %)**.
 
 ## Overview
 
