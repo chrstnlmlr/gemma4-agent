@@ -1,6 +1,6 @@
 # Gemma 4 Developer Agent
 
-Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal, rank 391 of 7,139 teams (top 5.5 %)**; scored submission is the unchanged public configuration of honghanhhh, see [Credits](#credits).
+Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal, rank 391 of 7,139 teams (top 5.5 %)** ([certificate](https://www.kaggle.com/certification/competitions/chrstnlmlr/gemma-4-developer-agent)); scored submission is the unchanged public configuration of honghanhhh, see [Credits](#credits).
 
 ## Overview
 
