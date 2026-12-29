@@ -1,0 +1,40 @@
+Gemma 4 Developer Agent
+Copyright 2026 Christian Lemler
+
+The copyright line above covers Christian Lemler's own code and changes. It does
+not cover the third-party material listed below.
+
+Third-party material
+--------------------
+
+variants/v1
+  Based on sample_submission/ from the data of the Kaggle competition
+  "Google - The Gemma 4 Developer Agent Competition"
+  (https://www.kaggle.com/competitions/gemma-4-developer-agent/data).
+  License stated on the data page (retrieved 2026-12-29): Apache 2.0.
+  Changes: placeholder LoRA adapters and their references removed; sampling
+  settings and evaluation budget changed; both prompts are unchanged.
+
+variants/v4
+  Agent configuration from the public Kaggle notebook
+  honghanhhh/gemma-4-baseline-lb-0-24, version 5
+  (now https://www.kaggle.com/code/honghanhhh/gemma-4-baseline),
+  which is based on
+  flexonafft/gemma-4-budget-aware-coding-agent-v2
+  (https://www.kaggle.com/code/flexonafft/gemma-4-budget-aware-coding-agent-v2).
+  License stated on both Kaggle pages (retrieved 2026-12-29): Apache 2.0.
+  Change: source comments added at the top of agent.yaml; otherwise unchanged.
+
+variants/v5, variants/e4b-a, variants/e4b-b
+  Modified versions of variants/v4 (same sources and license):
+  - v5: graph tools and the related prompt line removed; command limit 120 s
+    instead of 240 s.
+  - e4b-a: v5 with the base model gemma-4-e4b-it-qat-w4a16-ct.
+  - e4b-b: e4b-a with a revised verification step and an additional prompt step
+    for failed own tests.
+
+tools/build_eval_notebook.py
+  Contains code from the official starter notebook
+  ryanholbrook/getting-started-gemma-4-developer-agent
+  (https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent).
+  License stated on the Kaggle page (retrieved 2026-12-29): Apache 2.0.

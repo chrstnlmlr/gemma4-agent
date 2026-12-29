@@ -1,6 +1,6 @@
 # Gemma 4 Developer Agent
 
-Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal, rank 391 of 7,139 teams (top 5.5 %)**.
+Agent configurations and evaluation tooling for the Kaggle competition [Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (2026). Final result: **bronze medal, rank 391 of 7,139 teams (top 5.5 %)**; scored submission is the unchanged public configuration of honghanhhh, see [Credits](#credits).
 
 ## Overview
 
@@ -96,13 +96,13 @@ python tools/compare_e4b.py A=<results_dir_a> B=<results_dir_b>
 
 ## Paper
 
-`paper/` contains the paper-track writeup *Reproducibility Pitfalls in Coding-Agent Evaluation: Lessons from the Gemma 4 Developer Agent Competition* as submitted on 12 November 2026 (`paper/paper.md`, `paper/paper.pdf`; also on [Kaggle](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794423283023)). `evidence/` holds its evidence package; `python3 evidence/recompute.py` recomputes the variability results from the outcome CSV with the standard library only.
+`paper/` contains the paper-track writeup *Reproducibility Pitfalls in Coding-Agent Evaluation: Lessons from the Gemma 4 Developer Agent Competition* as submitted on 12 November 2026 (`paper/paper.md`, `paper/paper.pdf`; also on [Kaggle](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794423283023), DOI [10.34740/kaggle/w/125596](https://doi.org/10.34740/kaggle/w/125596); not peer reviewed). `evidence/` holds its evidence package; `python3 evidence/recompute.py` recomputes the variability results from the outcome CSV with the standard library only.
 
 ---
 
 ## Data
 
-Competition data (tasks, repository snapshots, code graphs, embeddings) is **not included** and may only be obtained from Kaggle under the competition rules. The files in `evals/` contain only task IDs and results or metrics derived from my own runs.
+Competition data (tasks, repository snapshots, code graphs, embeddings) is **not included** and may only be obtained from Kaggle under the competition rules. One exception: `variants/v1` is based on the official sample submission from the competition data (Apache 2.0, see [NOTICE](NOTICE)). The files in `evals/` contain only task IDs, results or metrics derived from my own runs, and the truncated end of the pytest output (up to 300 characters per task).
 
 ---
 
